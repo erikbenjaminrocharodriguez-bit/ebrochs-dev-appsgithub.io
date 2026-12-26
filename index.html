@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eliminación de cuenta — Gymdi</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --border: #dde2ec;
+      --text: #0e1422;
+      --muted: #5b667d;
+      --accent: #ff6b45;
+      --accent-text: #c2410c;
+      --soft: #ffe9e3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #080c16;
+        --card: #101725;
+        --border: #2a3652;
+        --text: #f8fafc;
+        --muted: #b6c2da;
+        --accent: #ff6b45;
+        --accent-text: #ff9b7d;
+        --soft: #2c1a24;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin-top: 0; color: var(--accent); font-size: 1.8rem; }
+    h2 { margin-top: 24px; font-size: 1.15rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p, li { color: var(--muted); }
+    strong, code { color: var(--text); }
+    .box {
+      background: var(--soft);
+      border: 1px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 16px 0;
+    }
+    code {
+      background: var(--bg);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Eliminación de cuenta y datos — Gymdi</h1>
+    <p><strong>Aplicación:</strong> Gymdi (<code>com.ebrr.gymdi</code>)<br />
+       <strong>Desarrollador / Responsable:</strong> [NOMBRE O RAZÓN SOCIAL DEL DESARROLLADOR]</p>
+
+    <p>Puedes eliminar tu cuenta de <strong>Gymdi</strong> y todos los datos asociados en cualquier momento mediante cualquiera de las dos opciones siguientes:</p>
+
+    <h2>Opción 1: Directamente desde la app</h2>
+    <ol>
+      <li>Abre <strong>Gymdi</strong> e inicia sesión con tu cuenta de Google.</li>
+      <li>Toca el icono de <strong>Ajustes</strong> (engranaje) en la esquina superior derecha.</li>
+      <li>Ve a la sección <strong>Cuenta y suscripción</strong>.</li>
+      <li>Pulsa <strong>Eliminar cuenta</strong> y confirma la acción.</li>
+    </ol>
+    <p>La eliminación se ejecuta de forma inmediata.</p>
+
+    <h2>Opción 2: Solicitud por correo electrónico (sin abrir la app)</h2>
+    <div class="box">
+      <p style="margin:0;">Envía un correo a <strong>[TU_CORREO_DE_SOPORTE@EJEMPLO.COM]</strong> desde la misma dirección de Google vinculada a tu cuenta de Gymdi, con el asunto: <code>Eliminar cuenta Gymdi</code>.</p>
+    </div>
+    <p>Procesaremos tu solicitud y confirmaremos la eliminación en un plazo máximo de <strong>30 días</strong>.</p>
+
+    <h2>Qué datos se eliminan</h2>
+    <ul>
+      <li>Tu cuenta de autenticación en <strong>Firebase Authentication</strong>.</li>
+      <li>Tu documento en <strong>Cloud Firestore</strong> (<code>UID</code>, correo electrónico, fecha de inicio de prueba, última verificación y estado de suscripción).</li>
+      <li>Tu base de datos local en el dispositivo (si eliminas la cuenta desde la app).</li>
+    </ul>
+
+    <h2>Qué datos se conservan y por cuánto tiempo</h2>
+    <p>Gymdi no conserva copias de seguridad personales tras la eliminación. Únicamente pueden permanecer los registros de transacciones financieras procesadas directamente por <strong>Google Play</strong> conforme a sus propias políticas legales y fiscales.</p>
+
+    <h2>Importante sobre suscripciones</h2>
+    <p>Eliminar tu cuenta de Gymdi <strong>no cancela automáticamente</strong> una suscripción activa en Google Play. Para evitar cobros futuros, cancélala desde <strong>Google Play → Pagos y suscripciones → Suscripciones</strong>.</p>
+  </main>
+</body>
+</html>
