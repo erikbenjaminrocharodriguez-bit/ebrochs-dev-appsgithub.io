@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — Gymdi</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --border: #dde2ec;
+      --text: #0e1422;
+      --muted: #5b667d;
+      --accent: #ff6b45;
+      --accent-text: #c2410c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #080c16;
+        --card: #101725;
+        --border: #2a3652;
+        --text: #f8fafc;
+        --muted: #b6c2da;
+        --accent: #ff6b45;
+        --accent-text: #ff9b7d;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin-top: 0; color: var(--accent); font-size: 1.9rem; }
+    h2 { margin-top: 28px; font-size: 1.2rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    h3 { margin-top: 18px; font-size: 1.02rem; }
+    p, li { color: var(--muted); }
+    strong, code { color: var(--text); }
+    a { color: var(--accent-text); }
+    .meta {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 0.94rem;
+    }
+    code {
+      background: var(--bg);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidad de Gymdi</h1>
+    <div class="meta">
+      <strong>Última actualización:</strong> 26 de diciembre de 2026<br />
+      <strong>Aplicación:</strong> Gymdi (<code>com.ebrr.gymdi</code>)<br />
+      <strong>Desarrollador / Responsable:</strong> [NOMBRE O RAZÓN SOCIAL DEL DESARROLLADOR]<br />
+      <strong>Correo de contacto:</strong> [TU_CORREO_DE_SOPORTE@EJEMPLO.COM]<br />
+      <strong>País:</strong> [TU PAÍS]
+    </div>
+
+    <h2>1. Introducción</h2>
+    <p>En <strong>Gymdi</strong> respetamos tu privacidad y estamos comprometidos con la protección de tus datos personales. Esta Política de Privacidad explica qué información recopilamos, cómo la usamos, dónde se almacena y cuáles son tus derechos al utilizar nuestra aplicación móvil para Android.</p>
+
+    <h2>2. Información que recopilamos</h2>
+    <h3>2.1 Datos de cuenta y autenticación (almacenados en la nube)</h3>
+    <p>Al iniciar sesión con Google (mediante Android Credential Manager y Firebase Authentication), tratamos únicamente los datos necesarios para identificar tu cuenta:</p>
+    <ul>
+      <li><strong>Identificador único de usuario (<code>UID</code>)</strong> generado por Firebase.</li>
+      <li><strong>Dirección de correo electrónico</strong> asociada a tu cuenta de Google.</li>
+      <li><strong>Fecha de inicio de la prueba gratuita (<code>trialStartedAt</code>)</strong>, <strong>última verificación (<code>lastCheckAt</code>)</strong> y <strong>estado de suscripción (<code>subscriptionStatus</code>)</strong>.</li>
+    </ul>
+
+    <h3>2.2 Datos de suscripción y compras</h3>
+    <p>La suscripción anual se procesa mediante <strong>Google Play Billing</strong> y se valida con <strong>RevenueCat</strong>. Compartimos el identificador <code>UID</code> únicamente para verificar tu suscripción o restaurar compras. <strong>Gymdi nunca recibe ni almacena</strong> datos de tarjetas o información bancaria.</p>
+
+    <h3>2.3 Datos de entrenamiento y medidas corporales (solo en tu dispositivo)</h3>
+    <p>Tu perfil físico (nombre, sexo, edad, estatura, peso, objetivo, nivel, equipamiento), rutinas, series, repeticiones, cargas, historial de sesiones, medidas corporales y fatiga muscular se almacenan <strong>exclusivamente de forma local en tu dispositivo</strong>. No se envían ni se sincronizan con nuestros servidores.</p>
+
+    <h3>2.4 Archivos de audio locales</h3>
+    <p>Si usas el reproductor de música integrado, la app lee archivos de audio locales (<code>READ_MEDIA_AUDIO</code> / <code>READ_EXTERNAL_STORAGE</code>) o los seleccionados por el usuario. Ningún audio se sube a internet ni se comparte.</p>
+
+    <h3>2.5 Permisos utilizados</h3>
+    <ul>
+      <li><code>POST_NOTIFICATIONS</code>: recordatorios diarios, controles de rutina activa en pantalla de bloqueo y controles de música.</li>
+      <li><code>VIBRATE</code>: aviso al finalizar el temporizador de descanso.</li>
+      <li><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code>: temporizador y controles de rutina activa.</li>
+      <li><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>: reproducción de música en segundo plano.</li>
+    </ul>
+
+    <h2>3. Cómo utilizamos la información</h2>
+    <ul>
+      <li>Permitirte iniciar sesión de forma segura con Google.</li>
+      <li>Gestionar la prueba gratuita de 7 días y validar la suscripción anual.</li>
+      <li>Proveer las funciones de entrenamiento, recordatorios y reproducción local de música.</li>
+    </ul>
+    <p><strong>Gymdi no vende datos personales, no muestra publicidad personalizada, no rastrea ubicación GPS y no accede a cámara, micrófono ni contactos.</strong></p>
+
+    <h2>4. Servicios de terceros</h2>
+    <ul>
+      <li><strong>Google Firebase (Authentication y Cloud Firestore):</strong> <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Política de privacidad</a></li>
+      <li><strong>Google Play Billing:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad</a></li>
+      <li><strong>RevenueCat:</strong> <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Política de privacidad</a></li>
+    </ul>
+
+    <h2>5. Seguridad de los datos</h2>
+    <p>Todas las comunicaciones con Firebase y RevenueCat se realizan mediante cifrado en tránsito (HTTPS/TLS). El acceso a tu documento en Firestore está protegido por reglas de seguridad para que solo tu cuenta pueda leerlo o eliminarlo.</p>
+
+    <h2>6. Conservación y eliminación de datos</h2>
+    <ul>
+      <li><strong>Desde la app:</strong> <code>Ajustes → Cuenta y suscripción → Eliminar cuenta</code> (elimina tu documento en Firestore, tu cuenta de Firebase Auth y tu base de datos local).</li>
+      <li><strong>Solo datos locales:</strong> <code>Ajustes → Datos y aplicación → Borrar todos mis datos</code>.</li>
+      <li><strong>Por correo:</strong> escribe a <strong>erikuy12.er@gmail.com</strong> desde el correo vinculado a tu cuenta. Atenderemos la solicitud en un plazo máximo de 30 días.</li>
+      <li><em>Suscripciones:</em> eliminar tu cuenta no cancela automáticamente una suscripción activa en Google Play; cancélala en Google Play → Pagos y suscripciones → Suscripciones.</li>
+    </ul>
+
+    <h2>7. Privacidad de menores</h2>
+    <p>Gymdi no está dirigida a menores de 13 años y no recopilamos intencionadamente información de menores.</p>
+
+    <h2>8. Cambios y contacto</h2>
+    <p>Podemos actualizar esta política ocasionalmente. Para cualquier consulta, escríbenos a <strong>erikuy12.er@gmail.com</strong>.</p>
+  </main>
+</body>
+</html>
